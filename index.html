@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="エキマエ・タイムコード：Mr.Mの指令室 - ARG 指令公開・提出フォーム・手がかりアーカイブ" />
+    <title>エキマエ・タイムコード：Mr.Mの指令室</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600&family=Noto+Serif+JP:wght@400;600&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">コンテンツへスキップ</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="ホームへ">
+          <img class="brand-mark" src="./assets/logo.svg" alt="Mr.M Mark" width="28" height="28" />
+          <span class="brand-name">エキマエ・タイムコード：Mr.Mの指令室</span>
+        </a>
+        <nav class="site-nav" aria-label="主要ナビゲーション">
+          <a href="#command-center">指令</a>
+          <a href="#submit">提出</a>
+          <a href="#archive">アーカイブ</a>
+          <a href="#q-area">Qのノイズ</a>
+        </nav>
+      </div>
+      <div class="timecode-rule" aria-hidden="true"></div>
+    </header>
+
+    <main id="main" class="site-main container" role="main">
+      <!-- Mr.M's Command Center -->
+      <section id="command-center" class="panel" aria-labelledby="command-title">
+        <h2 id="command-title" class="section-title">Mr.Mの指令</h2>
+
+        <div class="latest-brief">
+          <p class="lead">最新タスク：</p>
+          <ul class="task-list">
+            <li>駅前の掲示板に現れる「タイムコード」を記録せよ。</li>
+            <li>0と1のパターンから、次の集合地点を導出せよ。</li>
+            <li>進捗を提出フォームにて報告せよ。</li>
+          </ul>
+        </div>
+
+        <div class="progress-block" aria-live="polite">
+          <div class="progress-label">
+            <span class="label-text">記憶の回収率</span>
+            <span id="progress-text" class="value">2/5</span>
+          </div>
+          <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="5" aria-valuenow="2" aria-label="記憶の回収率">
+            <span id="progress-fill" class="progress-fill" style="width: 40%"></span>
+          </div>
+        </div>
+      </section>
+
+      <div class="timecode-rule" aria-hidden="true"></div>
+
+      <!-- Submission/Form Area -->
+      <section id="submit" class="panel" aria-labelledby="submit-title">
+        <h2 id="submit-title" class="section-title">パズル提出フォーム</h2>
+        <p class="muted">Google Forms の `iframe` を以下のプレースホルダーへ差し替えてください。</p>
+        <div class="embed-wrap">
+          <!-- 例）src をご自身のフォームURLに置き換え
+          <iframe src="https://docs.google.com/forms/d/e/FORM_ID/viewform?embedded=true" title="Puzzle Submission" loading="lazy"></iframe> -->
+          <div class="iframe-placeholder" role="img" aria-label="Google Form 埋め込みプレースホルダー">
+            <div class="placeholder-text">Google Forms をここに埋め込む</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="timecode-rule" aria-hidden="true"></div>
+
+      <!-- Archive/Gallery Area -->
+      <section id="archive" class="panel" aria-labelledby="archive-title">
+        <h2 id="archive-title" class="section-title">手がかりアーカイブ</h2>
+        <div class="gallery">
+          <a class="gallery-item" href="#" aria-label="Clue 1">
+            <img src="./assets/placeholder.svg" alt="Clue #1" />
+            <span class="caption">Clue #1</span>
+          </a>
+          <a class="gallery-item" href="#" aria-label="Clue 2">
+            <img src="./assets/placeholder.svg" alt="Clue #2" />
+            <span class="caption">Clue #2</span>
+          </a>
+          <a class="gallery-item" href="#" aria-label="Clue 3">
+            <img src="./assets/placeholder.svg" alt="Clue #3" />
+            <span class="caption">Clue #3</span>
+          </a>
+          <a class="gallery-item" href="#" aria-label="Clue 4">
+            <img src="./assets/placeholder.svg" alt="Clue #4" />
+            <span class="caption">Clue #4</span>
+          </a>
+        </div>
+      </section>
+
+      <div class="timecode-rule" aria-hidden="true"></div>
+
+      <!-- Q Noise/Warning Area -->
+      <section id="q-area" class="panel q-area" aria-labelledby="q-title">
+        <h2 id="q-title" class="section-title">Qのノイズ</h2>
+        <div class="q-message">
+          <p class="glitch" data-glitch="WARNING // 赤い信号は既に点灯している">
+            WARNING // 赤い信号は既に点灯している
+          </p>
+          <p>この帯域は監視下にある。タイムコードのズレに注意せよ。</p>
+        </div>
+      </section>
+
+      <div class="to-top"><a href="#top" aria-label="ページ上部へ戻る">▲</a></div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© <span id="year"></span> Mr.M 指令室</small>
+      </div>
+    </footer>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>

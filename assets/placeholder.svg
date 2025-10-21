@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#101C38"/>
+      <stop offset="1" stop-color="#1A1A1A"/>
+    </linearGradient>
+    <pattern id="p" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="transparent"/>
+      <rect y="7" width="8" height="1" fill="rgba(255,255,255,0.08)"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#g)"/>
+  <rect width="640" height="360" fill="url(#p)"/>
+  <rect x="16" y="16" width="608" height="328" rx="8" fill="rgba(0,0,0,0.2)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="50%" y="52%" dominant-baseline="middle" text-anchor="middle" font-family="'Noto Sans JP', Arial, sans-serif" font-size="24" fill="#FFC700">CLUE PLACEHOLDER</text>
+</svg>

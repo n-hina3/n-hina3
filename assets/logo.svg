@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" fill="none">
+  <!-- Stylized M with timecode bar -->
+  <rect x="1" y="1" width="26" height="26" rx="6" fill="#0F1A33" stroke="#2D3A66"/>
+  <path d="M6 20V8l4 6 4-6 4 6 4-6v12" stroke="#FFC700" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M4 23h20" stroke="#FFC700" stroke-opacity="0.5"/>
+</svg>
